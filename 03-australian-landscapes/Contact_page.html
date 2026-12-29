@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Australian Landscapes - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-hero {
+            background-image: url('https://images.unsplash.com/photo-1494233892892-84542a694e72?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGF1c3RyYWxpYW4lMjBsYW5kc2NhcGV8ZW58MHx8MHx8fDA%3D');
+        }
+    </style>
+</head>
+<body>
+<div id="wrapper">
+    <header>
+        <div class="site-banner contact-hero">
+            <div class="banner-copy">
+                <span class="page-tag">Contact.html</span>
+                <h1>Contact Page</h1>
+                <p>This page allows the website viewer to contact the site owner. The form is included for design purposes.</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="site-nav" id="top-nav">
+        <a href="index.html">Home</a>
+        <a href="Desert_page.html">Desert</a>
+        <a href="Coast_page.html">Coast</a>
+        <a href="Forest_page.html">Forest</a>
+        <a href="Contact_page.html">Contact</a>
+        <a href="References_page.html">References</a>
+        <a href="MetaPage.html">MetaPage</a>
+    </nav>
+
+    <main class="two-column">
+        <section>
+            <h2 class="section-title">Contact Details</h2>
+            <p><strong>Academic portfolio project</strong></p>
+            
+            <p style="font-style: italic; color: #59775c;">This is a sample contact page created for academic website design purposes.</p>
+            <img src="https://images.unsplash.com/photo-1602825166974-eb65bb2060b7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGF1c3RyYWxpYW4lMjBsYW5kc2NhcGV8ZW58MHx8MHx8fDA%3D" alt="Forest image on contact page" class="photo-thumb" width="820" border="1">
+        </section>
+
+        <aside>
+            <h2 class="section-title">Contact Form</h2>
+            <form class="contact-form" onsubmit="return false;">
+                <div>
+                    <label for="fullName">Full name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter a sample full name">
+                </div>
+
+                <div>
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter a sample email">
+                </div>
+
+                <div>
+                    <label for="topic">Topic</label>
+                    <select id="topic" name="topic">
+                        <option>General question</option>
+                        <option>Landscape feedback</option>
+                        <option>Travel comment</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Write a message here"></textarea>
+                </div>
+
+                <button type="button" disabled>Send message (demo only)</button>
+            </form>
+        </aside>
+    </main>
+
+    <footer>
+        <p>2026 Australian Landscapes Website</p>
+        <p>Academic portfolio project</p>
+        
+    </footer>
+</div>
+</body>
+</html>
