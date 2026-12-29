@@ -1,13 +1,24 @@
-# University IT Project Diagram
+# Introduction to Information Technology | Academic Projects
 
-## Overview
+A collection of coursework from Introduction to Information Technology (IIT), University of Canberra, Semester 1, 2026. The projects cover problem solving, Python programming, web development, and database-backed desktop applications.
 
-This repository contains a visual artefact for an introductory IT project. The current project file is a university-related diagram saved as an image.
+## Projects
 
-## Project file
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [01 — Tank Control System](01-tank-control-system/) | Sensor-based valve control design | Boolean logic, truth tables, logic gates |
+| [02 — Mars Climate Monitoring System](02-mars-climate-monitoring/) | Educational flight-condition analysis | Python, numerical calculations, CLI |
+| [03 — Australian Landscapes Website](03-australian-landscapes/) | Multi-page informational website | HTML, CSS |
+| [04 — Business Loan Decision Support System](04-business-loan-system/) | Desktop loan calculator and record management | Python, Tkinter, SQLite, HTML reports |
 
-- [University Get diagram](University%20Get.drawio.png) — the diagram included with this project.
+## Featured project
 
-## Notes
+The Business Loan Decision Support System brings together a graphical interface, input validation, financial calculations, database storage, and report generation in one coursework application.
 
-This repository currently contains the diagram image only. The README describes the files that are present and does not assume additional system features or implementation details.
+## Earlier work
+
+[University IT diagram](University%20Get.drawio.png) — preserved from the original repository.
+
+## About this collection
+
+The projects are educational demonstrations, not production systems. Private student details, original submission documents, and generated records are excluded from this public portfolio edition. Source code is preserved apart from public-facing website privacy and documentation cleanup.
