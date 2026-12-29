@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite*
+loan_report.txt
+loan_report.html
+.DS_Store
